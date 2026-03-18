@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoleStyle | Premium Shoes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">SoleStyle</div>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Shop</a></li>
+                <li><a href="#">Men</a></li>
+                <li><a href="#">Women</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="cart">🛒</div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Step Into Comfort & Style</h1>
+        <p>Discover premium footwear designed for every occasion.</p>
+        <a href="#" class="btn">Shop Now</a>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="products">
+        <h2>Featured Shoes</h2>
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="shoe1.jpg" alt="Running Shoes">
+                <h3>Running Pro</h3>
+                <p>$89.99</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="shoe2.jpg" alt="Casual Shoes">
+                <h3>Casual Flex</h3>
+                <p>$69.99</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="shoe3.jpg" alt="Formal Shoes">
+                <h3>Elegant Leather</h3>
+                <p>$119.99</p>
+                <button>Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <h2>About SoleStyle</h2>
+        <p>
+            We craft high-quality shoes that blend comfort, durability, and modern design.
+            Whether you're running, working, or relaxing — we've got you covered.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 SoleStyle. All rights reserved.</p>
+        <div class="socials">
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">Twitter</a>
+        </div>
+    </footer>
+
+</body>
+</html>
